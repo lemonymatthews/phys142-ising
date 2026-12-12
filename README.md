@@ -1,6 +1,8 @@
 # 2D Ising model with Markov chain Monte Carlo
 
-UC San Diego · PHYS 142 · Fall 2026 · Final project 2
+UC San Diego · PHYS 142 · Fall 2026 · Final project 
+
+Selina Zhang, Rica Tang, Matthew Seo, Yikai Lu
 
 We use single-spin Metropolis updates on periodic square lattices to study magnetization, autocorrelation, susceptibility, heat capacity and the phase diagram in the magnetic field–temperature plane. We use J = k_B = 1.
 
