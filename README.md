@@ -6,13 +6,13 @@ We use single-spin Metropolis updates on periodic square lattices to study magne
 
 ## Setup
 
-Install Conda, download and extract the repository or clone it, then open a terminal in the folder containing environment.yml. Run the following once to create the environment.
+We used Conda to manage our package dependencies. The configuration file should contain all the package dependencies needed to run our code, and so the command below should complete the environment set up on any device, given that Conda is available.
 
 ```bash
 conda env create -f environment.yml
 ```
 
-Start each session from the same folder.
+Then, activate environment and open any IDE (we used jupyter lab).
 
 ```bash
 conda activate ising
